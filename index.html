@@ -40,6 +40,9 @@ header{text-align:center;padding:44px 0 10px}
 .when{display:inline-flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:18px}
 .chip{font-weight:700;font-size:14px;letter-spacing:.02em;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--head);box-shadow:0 2px 8px rgba(16,113,185,.06)}
 .chip.g{background:#F1F8E6;border-color:#DCEBC4;color:#4F7D14}
+a.chip{text-decoration:none;transition:background .15s}
+.chip.b{background:#EAF4FB;border-color:#C9E2F4;color:#1071B9}
+a.chip.b:hover{background:#D9EBF8}
 .logo{width:min(560px,92%);margin:0 auto 6px}
 h1{font-family:var(--f-head);font-weight:700;color:var(--head);font-size:clamp(30px,5.2vw,50px);line-height:1.08;margin:14px 0 10px;letter-spacing:-.01em}
 .lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);margin:0 auto;max-width:560px}
@@ -146,7 +149,7 @@ footer a{font-weight:700;text-decoration:none}
 
 <div class="wrap">
   <header>
-    <div class="when"><span class="chip g">Pre-conference + essential tech check: December 2</span><span class="chip">Main event: December 9 to 11</span></div>
+    <div class="when"><a class="chip b" id="preconf" href="https://connectors.circle.so/c/2025-summit-schedule/pre-conference-so-what-do-you-do-for-a-living" target="_blank" rel="noopener">Pre-conference + essential tech check: December 2 &rsaquo;</a><script>if(Date.now()>=Date.parse("2026-12-03T00:00:00-05:00"))document.getElementById("preconf").remove()</script><span class="chip">Main event: December 9 to 11</span></div>
     <img class="logo" src="assets/cs26-wordmark.png" alt="Connectors Summit 2026" width="1000" height="260">
     <h1>Your summit, one tap away.</h1>
     <p class="lede">Everything you need. Bookmark this page and come back anytime.</p>
@@ -216,11 +219,11 @@ footer a{font-weight:700;text-decoration:none}
         <div class="shot"><div class="bar"><i></i><i></i><i></i><span>live.remo.co</span></div><img src="assets/remo.webp" alt="The Remo summit floor: small tables and lounges where attendees sit together on video" width="1400" height="788" loading="lazy"></div>
         <p>Every live session happens in Remo, in small groups around virtual tables. You'll find each Remo link in the Summit Schedule.</p>
         <div class="callout warn">
-          <p><strong>Test your tech before December 2.</strong></p>
+          <p><strong>Test your tech before the summit.</strong></p>
           <p>Use Chrome on a laptop or desktop. Phones and tablets don't work well.</p>
           <p>On a work computer? Company firewalls and VPNs can block Remo. Run the gear test on the computer you'll actually use. If it fails, try a personal computer or ask your IT team to allow Remo.</p>
         </div>
-        <p>Then join us for the Pre-Conference and an Essential Tech Check on December 2.</p>
+        <p id="preconf2">Then join us for the Pre-Conference and an Essential Tech Check on December 2.</p><script>if(Date.now()>=Date.parse("2026-12-03T00:00:00-05:00"))document.getElementById("preconf2").remove()</script>
         <a class="cta" href="https://live.remo.co/geartest" target="_blank" rel="noopener">Run the Remo gear test</a>
       </article>
     </div>
